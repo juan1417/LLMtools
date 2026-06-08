@@ -1,0 +1,44 @@
+{
+    "qwen":[
+        {
+            "model": "qwen3:8b",
+            "description": "Qwen3 8B is a powerful language model designed for various natural language processing tasks. It excels in understanding and generating human-like text, making it suitable for applications such as chatbots, content creation, and more.",
+            "types": [
+                "text",
+                 "code"
+                ]
+        },
+        {
+            "model": "qwen3-vl:8b",
+            "description": "Qwen3-VL 8B is an advanced multimodal language",
+            "types": [
+                "text",
+                 "image",
+                 "ocr",
+                 "ui-analysis"
+                ]
+        }
+    ],
+    "gemma":[
+        {
+            "model": "gemma4:8b",
+            "description": "Gemma4 8B is a state-of-the-art language model",
+            "types": [
+                "text",
+                 "code",
+                 "light-tasks"
+                ]
+        }
+    ],
+    "deepseek":[
+        {
+            "model": "deepseek-r1:8b",
+            "description": "DeepSeek r1 8B is a cutting-edge language model designed for deep understanding and generation of text. It is optimized for tasks that require nuanced comprehension and context-aware responses, making it ideal for applications such as advanced chatbots, content creation, and more.",
+            "types": [
+                "text",
+                 "code",
+                 "reasoning-tasks"
+                ]
+        }
+    ]
+}
